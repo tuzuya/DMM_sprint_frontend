@@ -1,4 +1,3 @@
-import { Timeline } from "@/components/Timeline";
 import { TimelineFeed } from "@/components/TimelineFeed";
 import { Yweet } from "@/types/yweet";
 /**

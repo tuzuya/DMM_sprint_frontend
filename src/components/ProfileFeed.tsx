@@ -3,7 +3,6 @@ import { useState } from "react";
 import { Yweet } from "@/types/yweet";
 import { YweetCard } from "./YweetCard";
 import { useAuth } from "@/auth/AuthProvider";
-import { PostYweetForm } from "@/components/PostYweetForm"
 import { ConfirmDialog } from "@/components/ConfirmDialog";
 
 
@@ -13,7 +12,6 @@ type ProfileFeedProps = {
 
 export function ProfileFeed({ initialYweets }: ProfileFeedProps) {
   const { user, getAuthenticationHeader } = useAuth();
-  const isLoggedIn = !!user;
   const [ isDone, setIsDone ] = useState(false);
   const [ yweets, setYweets ] = useState<Yweet[]>(initialYweets);
   const [ deletingId, setDeletingId ] = useState<number | null>(null);

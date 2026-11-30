@@ -1,9 +1,7 @@
 import { Timeline } from "@/components/Timeline";
 import Link from "next/link";
-import { YweetCard } from "@/components/YweetCard";
 import type { Yweet } from "@/types/yweet";
 import { ProfileFeed } from "@/components/ProfileFeed";
-import { ProfileActionButton } from "@/components/ProfileActionButton";
 import { ProfileHeader } from "@/components/ProfileHeader";
 import type { User } from "@/types/user";
 import { cookies } from "next/headers";
